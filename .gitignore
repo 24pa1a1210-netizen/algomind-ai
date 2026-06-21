@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+
+# Environment — NEVER commit
+.env
+
+# Build output
+dist/
+
+# SQLite database (contains user data)
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Archives
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/settings.json
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Replit internal (not needed outside Replit)
+.replit
+replit.nix
+.cache/
+.local/
+.upm/
