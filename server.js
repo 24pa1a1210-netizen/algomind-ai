@@ -459,7 +459,7 @@ app.delete('/api/history/:id', isAuthenticated, async (req, res) => {
 // ─── Serve built frontend in production ───────────────────────────────────────
 if (IS_PRODUCTION) {
     app.use(express.static(path.join(__dirname, 'dist')));
-    app.get('*', (req, res) => {
+    app.get('/*', (req, res) => {
         res.sendFile(path.join(__dirname, 'dist', 'index.html'));
     });
 }
